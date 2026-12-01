@@ -1,0 +1,35 @@
+# Python bytecode and test/type-check caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local credentials and machine-specific secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime state, logs, exports, and pre-publication backups
+database/*.db
+database/*.db-*
+outputs/
+backups/
+*.log
+
+# Bootstrap utility is not part of the application source
+get-pip.py
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

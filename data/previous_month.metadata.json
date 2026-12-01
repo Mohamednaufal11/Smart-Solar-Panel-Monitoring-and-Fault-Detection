@@ -1,0 +1,13 @@
+{
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "days": 30,
+  "panel_count": 100,
+  "rows": 72000,
+  "sampling_interval": "1 hour",
+  "source": "Synthetic demonstration data generated because no complete previous-month meter archive was present.",
+  "is_physical_telemetry": false,
+  "seed": 202610,
+  "energy_definition": "energy_kwh = hourly average power_kw \u00d7 1 hour",
+  "archive_version": 4
+}

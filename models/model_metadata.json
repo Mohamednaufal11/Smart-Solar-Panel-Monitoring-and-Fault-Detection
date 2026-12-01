@@ -1,0 +1,37 @@
+{
+  "dataset_rows": 72000,
+  "panel_count": 100,
+  "train_size": 57600,
+  "test_size": 14400,
+  "test_start_timestamp": "2026-11-13 23:00:00",
+  "baseline_features": [
+    "irradiance",
+    "panel_temp",
+    "ambient_temp",
+    "humidity",
+    "wind_speed",
+    "cloud_cover"
+  ],
+  "enhanced_features": [
+    "irradiance",
+    "panel_temp",
+    "ambient_temp",
+    "humidity",
+    "wind_speed",
+    "cloud_cover",
+    "hour",
+    "hour_sin",
+    "hour_cos",
+    "panel_num",
+    "history_power",
+    "irr_temp"
+  ],
+  "baseline_training_seconds": 5.819146299967542,
+  "enhanced_training_seconds": 85.20408330002101,
+  "isolation_forest_training_seconds": 2.4287952999584377,
+  "best_params": {
+    "max_depth": 16,
+    "min_samples_leaf": 2,
+    "n_estimators": 130
+  }
+}

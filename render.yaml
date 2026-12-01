@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: smart-solar-panel-demo
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./web_demo/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
